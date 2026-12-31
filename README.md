@@ -1,6 +1,8 @@
 # Solve UAV · 几千字节的规则能替代强化学习吗？
 
-**[打开交互展厅](https://flight-atlas-zipeng.superboysb.chatgpt.site/)**　·　[逐局对照](https://flight-atlas-zipeng.superboysb.chatgpt.site/?view=paired)　·　[改变延迟占比](https://flight-atlas-zipeng.superboysb.chatgpt.site/?view=mix)　·　[全部 32 组实验](#experiments)　·　[新年推文 · 14 段视频](assets/wechat-2027/)
+**[打开交互展厅](https://flight-atlas-zipeng.superboysb.chatgpt.site/)**　·　[逐局对照](https://flight-atlas-zipeng.superboysb.chatgpt.site/?view=paired)　·　[改变延迟占比](https://flight-atlas-zipeng.superboysb.chatgpt.site/?view=mix)　·　[全部 32 组实验](#experiments)
+
+**[2027 新年推文排版模板](assets/wechat-2027/)**　[下载完整推文包](https://codeload.github.com/superboySB/solve-uav/zip/0710fac1922e6da0b3c2e6346e56dbaf047701ca)　含 Word 排版稿、纯文字正文、素材清单、12 段视频和 12 张封面。
 
 无人机已经跟着目标飞完全程，拍出来的片子却经常找不到主角。这样的跟拍算成功吗？
 

@@ -1,38 +1,145 @@
-# 我们离「彻底搞定无人机」只差一个小数点？
+**微分智飞 2027 新年推文排版模板**
 
-**微分智飞 · 2027 新年推文**　[打包下载 14 段视频（ZIP，26.3 MB）](https://codeload.github.com/superboySB/solve-uav/zip/e3131f236ce74612ff6d3830b2c6434fdf86d47e)　·　[逐个查看 MP4](videos/)
+[下载 Word 排版稿](https://raw.githubusercontent.com/superboySB/solve-uav/main/assets/wechat-2027/%E5%BE%AE%E5%88%86%E6%99%BA%E9%A3%9E_2027%E6%96%B0%E5%B9%B4%E6%8E%A8%E6%96%87_%E6%8E%92%E7%89%88%E7%A8%BF.docx)　[查看纯文字](推文正文.txt)　[查看素材清单](素材清单.md)　[下载 12 段视频](https://codeload.github.com/superboySB/solve-uav/zip/dc6e774d308d9c63a84c4243f8f990ca424d19ab)
 
-视频按文章中的出场顺序编号，共约 2 分 40 秒。全部为无声仿真录像。点击下方画面，可以在展厅里回看对应的飞行过程。
+> 排版时，从下方英文标题开始复制。将每处「插入视频」或「依次插入」的提示和预览图替换为同名视频。多段连放时，按编号从小到大排列。
 
-| 侧身过窄缝 | 三机搬运 | 六机排球 |
-|:--:|:--:|:--:|
-| [![侧身穿越倾斜窄缝](../../06-%E4%BE%A7%E8%BA%AB%E7%A9%BF%E8%BF%87%E5%80%BE%E6%96%9C%E7%AA%84%E7%BC%9D/preview.jpg)](https://flight-atlas-zipeng.superboysb.chatgpt.site/#film-50) | [![三机协作搬运](../../03-%E4%B8%89%E6%9C%BA%E5%90%88%E5%8A%9B%E6%90%AC%E8%BF%90%E4%B8%8E%E8%BD%AC%E5%90%91/preview.jpg)](https://flight-atlas-zipeng.superboysb.chatgpt.site/#film-75) | [![六架无人机打排球](../../04-%E5%85%AD%E6%9E%B6%E6%97%A0%E4%BA%BA%E6%9C%BA%E6%89%93%E6%8E%92%E7%90%83/preview.jpg)](https://flight-atlas-zipeng.superboysb.chatgpt.site/#film-43) |
+---
 
-## 视频清单
+# We have completely solved UAV.
 
-ZIP 和 [videos](videos/) 目录保留了推文所链接的 14 个文件，仅调整文件名。剪辑时如需最高画质，请将第 **01** 段换成[高速穿门竞速原画](https://flight-atlas-zipeng.superboysb.chatgpt.site/films/001.mp4)，第 **05** 段换成[双机吊货绕八字原画](https://flight-atlas-zipeng.superboysb.chatgpt.site/films/069.mp4)。其余 12 段与展厅原片完全一致。
+先叠个甲。本文纯属一次 Vibe Coding 整活，**全程仿真**，请放心食用。
 
-| 顺序 | 推文视频 | 时长 | 分辨率 | 原画 |
-|:--:|:--|--:|:--:|:--:|
-| 01 | [高速穿门竞速](videos/01-%E9%AB%98%E9%80%9F%E7%A9%BF%E9%97%A8%E7%AB%9E%E9%80%9F.mp4) | 14.33 秒 | 1280 × 720 | [原画 MP4](https://flight-atlas-zipeng.superboysb.chatgpt.site/films/001.mp4) |
-| 02 | [穿越百柱阵](videos/02-%E7%A9%BF%E8%B6%8A%E7%99%BE%E6%9F%B1%E9%98%B5.mp4) | 10.16 秒 | 960 × 540 | [原画 MP4](https://raw.githubusercontent.com/superboySB/solve-uav/main/assets/wechat-2027/videos/02-%E7%A9%BF%E8%B6%8A%E7%99%BE%E6%9F%B1%E9%98%B5.mp4) |
-| 03 | [侧身穿越倾斜窄缝](videos/03-%E4%BE%A7%E8%BA%AB%E7%A9%BF%E8%B6%8A%E5%80%BE%E6%96%9C%E7%AA%84%E7%BC%9D.mp4) | 5.72 秒 | 1280 × 720 | [原画 MP4](https://raw.githubusercontent.com/superboySB/solve-uav/main/assets/wechat-2027/videos/03-%E4%BE%A7%E8%BA%AB%E7%A9%BF%E8%B6%8A%E5%80%BE%E6%96%9C%E7%AA%84%E7%BC%9D.mp4) |
-| 04 | [吊货竞速](videos/04-%E5%90%8A%E8%B4%A7%E7%AB%9E%E9%80%9F.mp4) | 15.00 秒 | 1360 × 768 | [原画 MP4](https://raw.githubusercontent.com/superboySB/solve-uav/main/assets/wechat-2027/videos/04-%E5%90%8A%E8%B4%A7%E7%AB%9E%E9%80%9F.mp4) |
-| 05 | [双机吊货绕八字](videos/05-%E5%8F%8C%E6%9C%BA%E5%90%8A%E8%B4%A7%E7%BB%95%E5%85%AB%E5%AD%97.mp4) | 20.00 秒 | 1440 × 900 | [原画 MP4](https://flight-atlas-zipeng.superboysb.chatgpt.site/films/069.mp4) |
-| 06 | [三机协作搬运](videos/06-%E4%B8%89%E6%9C%BA%E5%8D%8F%E4%BD%9C%E6%90%AC%E8%BF%90.mp4) | 20.00 秒 | 1280 × 720 | [原画 MP4](https://raw.githubusercontent.com/superboySB/solve-uav/main/assets/wechat-2027/videos/06-%E4%B8%89%E6%9C%BA%E5%8D%8F%E4%BD%9C%E6%90%AC%E8%BF%90.mp4) |
-| 07 | [空中旋拧阀门](videos/07-%E7%A9%BA%E4%B8%AD%E6%97%8B%E6%8B%A7%E9%98%80%E9%97%A8.mp4) | 8.00 秒 | 960 × 540 | [原画 MP4](https://raw.githubusercontent.com/superboySB/solve-uav/main/assets/wechat-2027/videos/07-%E7%A9%BA%E4%B8%AD%E6%97%8B%E6%8B%A7%E9%98%80%E9%97%A8.mp4) |
-| 08 | [开柜取物](videos/08-%E5%BC%80%E6%9F%9C%E5%8F%96%E7%89%A9.mp4) | 22.92 秒 | 1280 × 720 | [原画 MP4](https://raw.githubusercontent.com/superboySB/solve-uav/main/assets/wechat-2027/videos/08-%E5%BC%80%E6%9F%9C%E5%8F%96%E7%89%A9.mp4) |
-| 09 | [六架无人机打排球](videos/09-%E5%85%AD%E6%9E%B6%E6%97%A0%E4%BA%BA%E6%9C%BA%E6%89%93%E6%8E%92%E7%90%83.mp4) | 6.28 秒 | 1280 × 720 | [原画 MP4](https://raw.githubusercontent.com/superboySB/solve-uav/main/assets/wechat-2027/videos/09-%E5%85%AD%E6%9E%B6%E6%97%A0%E4%BA%BA%E6%9C%BA%E6%89%93%E6%8E%92%E7%90%83.mp4) |
-| 10 | [双机配合，一传一扣命中靶圈](videos/10-%E5%8F%8C%E6%9C%BA%E9%85%8D%E5%90%88%EF%BC%8C%E4%B8%80%E4%BC%A0%E4%B8%80%E6%89%A3%E5%91%BD%E4%B8%AD%E9%9D%B6%E5%9C%88.mp4) | 3.12 秒 | 1600 × 900 | [原画 MP4](https://raw.githubusercontent.com/superboySB/solve-uav/main/assets/wechat-2027/videos/10-%E5%8F%8C%E6%9C%BA%E9%85%8D%E5%90%88%EF%BC%8C%E4%B8%80%E4%BC%A0%E4%B8%80%E6%89%A3%E5%91%BD%E4%B8%AD%E9%9D%B6%E5%9C%88.mp4) |
-| 11 | [无人机连续颠球](videos/11-%E6%97%A0%E4%BA%BA%E6%9C%BA%E8%BF%9E%E7%BB%AD%E9%A2%A0%E7%90%83.mp4) | 10.02 秒 | 1280 × 720 | [原画 MP4](https://raw.githubusercontent.com/superboySB/solve-uav/main/assets/wechat-2027/videos/11-%E6%97%A0%E4%BA%BA%E6%9C%BA%E8%BF%9E%E7%BB%AD%E9%A2%A0%E7%90%83.mp4) |
-| 12 | [换回原球后的慢动作回放](videos/12-%E6%8D%A2%E5%9B%9E%E5%8E%9F%E7%90%83%E5%90%8E%E7%9A%84%E6%85%A2%E5%8A%A8%E4%BD%9C%E5%9B%9E%E6%94%BE.mp4) | 4.20 秒 | 1280 × 720 | [原画 MP4](https://raw.githubusercontent.com/superboySB/solve-uav/main/assets/wechat-2027/videos/12-%E6%8D%A2%E5%9B%9E%E5%8E%9F%E7%90%83%E5%90%8E%E7%9A%84%E6%85%A2%E5%8A%A8%E4%BD%9C%E5%9B%9E%E6%94%BE.mp4) |
-| 13 | [顶风画一颗五角星](videos/13-%E9%A1%B6%E9%A3%8E%E7%94%BB%E4%B8%80%E9%A2%97%E4%BA%94%E8%A7%92%E6%98%9F.mp4) | 10.00 秒 | 1280 × 720 | [原画 MP4](https://raw.githubusercontent.com/superboySB/solve-uav/main/assets/wechat-2027/videos/13-%E9%A1%B6%E9%A3%8E%E7%94%BB%E4%B8%80%E9%A2%97%E4%BA%94%E8%A7%92%E6%98%9F.mp4) |
-| 14 | [高速画八字](videos/14-%E9%AB%98%E9%80%9F%E7%94%BB%E5%85%AB%E5%AD%97.mp4) | 10.00 秒 | 1280 × 720 | [原画 MP4](https://raw.githubusercontent.com/superboySB/solve-uav/main/assets/wechat-2027/videos/14-%E9%AB%98%E9%80%9F%E7%94%BB%E5%85%AB%E5%AD%97.mp4) |
+## 事情还得从一支笔说起
 
-## 对照看点
+最近，Jiayi Weng（n+e）在 X 上分享了一些关于 Heuristic Learning（启发式学习）的有趣尝试。其中，一个仅有 **365 字节**的转笔策略，成功引起了我们的注意。
 
-- **04–06 · 从一架到三架**　先看转弯时货物怎么摆，再看三架无人机怎样调整高度，把箱子转正。
-- **11–12 · 那个小数点**　先看 4.72 克的球连续弹起，再看 47.2 克的球撞上球拍后，机身发生了什么。第 12 段已是慢动作。
-- **13–14 · 片尾航迹**　先是送给无人机前辈们的五角星，再是送给读者的八字。新年快乐，快乐多到 ∞。
+如果让 AI 自己写程序、观察运行结果、分析失败原因，再动手修改程序，它究竟能学会多少技能？
 
-[返回 Solve UAV](../../README.md)　·　[浏览全部仿真录像](https://flight-atlas-zipeng.superboysb.chatgpt.site/)
+作为一群天天研究怎么让无人机飞起来的人，我们很难忍住不试试。
+
+于是，我们打开了 Astra，开始了一场朴实无华的 Vibe Coding。
+
+**AI 负责写代码，无人机负责飞，门框负责提供反馈。**
+
+## 先学会飞，再学会挤地铁
+
+无人机顶着风，连续穿过一道道竞速门。上一个弯还没转完，它已经开始为下一个弯调整姿态。
+
+> **插入视频**　[01-高速穿门竞速.mp4](videos/01-%E9%AB%98%E9%80%9F%E7%A9%BF%E9%97%A8%E7%AB%9E%E9%80%9F.mp4)
+>
+> <a href="videos/01-%E9%AB%98%E9%80%9F%E7%A9%BF%E9%97%A8%E7%AB%9E%E9%80%9F.mp4"><img src="covers/01-%E9%AB%98%E9%80%9F%E7%A9%BF%E9%97%A8%E7%AB%9E%E9%80%9F.jpg" width="310" alt="高速穿门竞速"></a>
+
+换个场景，前面密密麻麻全是柱子。无人机扫一眼深度图，找出能容纳自己的空隙，丝滑地钻过去。
+
+> **插入视频**　[02-穿越百柱阵.mp4](videos/02-%E7%A9%BF%E8%B6%8A%E7%99%BE%E6%9F%B1%E9%98%B5.mp4)
+>
+> <a href="videos/02-%E7%A9%BF%E8%B6%8A%E7%99%BE%E6%9F%B1%E9%98%B5.mp4"><img src="covers/02-%E7%A9%BF%E8%B6%8A%E7%99%BE%E6%9F%B1%E9%98%B5.jpg" width="310" alt="穿越百柱阵"></a>
+
+如果连正常飞过去的空间都没有呢？
+
+**那就侧着飞。**
+
+门框一歪，它也跟着侧过身子，贴着门框钻了过去。
+
+> **插入视频**　[03-侧身穿越倾斜窄缝.mp4](videos/03-%E4%BE%A7%E8%BA%AB%E7%A9%BF%E8%B6%8A%E5%80%BE%E6%96%9C%E7%AA%84%E7%BC%9D.mp4)
+>
+> <a href="videos/03-%E4%BE%A7%E8%BA%AB%E7%A9%BF%E8%B6%8A%E5%80%BE%E6%96%9C%E7%AA%84%E7%BC%9D.mp4"><img src="covers/03-%E4%BE%A7%E8%BA%AB%E7%A9%BF%E8%B6%8A%E5%80%BE%E6%96%9C%E7%AA%84%E7%BC%9D.jpg" width="310" alt="侧身穿越倾斜窄缝"></a>
+
+这项技能，早高峰挤地铁的朋友应该非常熟悉。
+
+## 会飞了，该干点活了
+
+在无人机下面挂个重物，问题突然变得有趣起来。
+
+**飞机已经拐弯了，货物还想直走。**
+
+程序得先看吊绳的角度，预判货物会往哪儿甩，再决定无人机怎么飞。
+
+一架无人机吊着货物赶路，两架吊着货物画八字，三架凑在一起，已经可以合力搬运两公斤的重物了。
+
+> **依次插入**　[04-吊货竞速.mp4](videos/04-%E5%90%8A%E8%B4%A7%E7%AB%9E%E9%80%9F.mp4)　[05-双机吊货绕八字.mp4](videos/05-%E5%8F%8C%E6%9C%BA%E5%90%8A%E8%B4%A7%E7%BB%95%E5%85%AB%E5%AD%97.mp4)　[06-三机协作搬运.mp4](videos/06-%E4%B8%89%E6%9C%BA%E5%8D%8F%E4%BD%9C%E6%90%AC%E8%BF%90.mp4)
+>
+> <a href="videos/04-%E5%90%8A%E8%B4%A7%E7%AB%9E%E9%80%9F.mp4"><img src="covers/04-%E5%90%8A%E8%B4%A7%E7%AB%9E%E9%80%9F.jpg" width="210" alt="吊货竞速"></a> <a href="videos/05-%E5%8F%8C%E6%9C%BA%E5%90%8A%E8%B4%A7%E7%BB%95%E5%85%AB%E5%AD%97.mp4"><img src="covers/05-%E5%8F%8C%E6%9C%BA%E5%90%8A%E8%B4%A7%E7%BB%95%E5%85%AB%E5%AD%97.jpg" width="210" alt="双机吊货绕八字"></a> <a href="videos/06-%E4%B8%89%E6%9C%BA%E5%8D%8F%E4%BD%9C%E6%90%AC%E8%BF%90.mp4"><img src="covers/06-%E4%B8%89%E6%9C%BA%E5%8D%8F%E4%BD%9C%E6%90%AC%E8%BF%90.jpg" width="210" alt="三机协作搬运"></a>
+
+尤其是最后这个场景，建议大家盯着箱子上的黄边看。
+
+三架飞机各管一个吊点，靠调整彼此的高度，把箱子一点点转正。
+
+隔着屏幕，我们仿佛都能听见它们在喊——
+
+**“你那头再抬高一点儿！”**
+
+搬过桌子的都懂，最后这一步最费嘴。
+
+当然，它们还可以拧阀门、开柜子、拿罐子。
+
+> **依次插入**　[07-空中旋拧阀门.mp4](videos/07-%E7%A9%BA%E4%B8%AD%E6%97%8B%E6%8B%A7%E9%98%80%E9%97%A8.mp4)　[08-开柜取物.mp4](videos/08-%E5%BC%80%E6%9F%9C%E5%8F%96%E7%89%A9.mp4)
+>
+> <a href="videos/07-%E7%A9%BA%E4%B8%AD%E6%97%8B%E6%8B%A7%E9%98%80%E9%97%A8.mp4"><img src="covers/07-%E7%A9%BA%E4%B8%AD%E6%97%8B%E6%8B%A7%E9%98%80%E9%97%A8.jpg" width="270" alt="空中旋拧阀门"></a> <a href="videos/08-%E5%BC%80%E6%9F%9C%E5%8F%96%E7%89%A9.mp4"><img src="covers/08-%E5%BC%80%E6%9F%9C%E5%8F%96%E7%89%A9.jpg" width="270" alt="开柜取物"></a>
+
+看到这里，我们差点就信了开头那句英文。
+
+## 体育老师的含金量还在上升
+
+既然都这么能干了，工作之余，打个排球不过分吧？
+
+> **插入视频**　[09-六架无人机打排球.mp4](videos/09-%E5%85%AD%E6%9E%B6%E6%97%A0%E4%BA%BA%E6%9C%BA%E6%89%93%E6%8E%92%E7%90%83.mp4)
+>
+> <a href="videos/09-%E5%85%AD%E6%9E%B6%E6%97%A0%E4%BA%BA%E6%9C%BA%E6%89%93%E6%8E%92%E7%90%83.mp4"><img src="covers/09-%E5%85%AD%E6%9E%B6%E6%97%A0%E4%BA%BA%E6%9C%BA%E6%89%93%E6%8E%92%E7%90%83.jpg" width="310" alt="六架无人机打排球"></a>
+
+橙队发球，蓝队一传、二传，紧接着一记扣杀，直奔对方后场。
+
+橙队还在往回赶，小黄球先到了。
+
+这里面有一条相当实用的启发式规则，想必大家的体育老师都教过。
+
+**“往没人的地方打！”**
+
+再看看下面这两位的配合。
+
+一架把球托高，另一架迎上去一扣，球越过球网，正中对面的绿色靶圈。
+
+> **插入视频**　[10-双机配合，一传一扣命中靶圈.mp4](videos/10-%E5%8F%8C%E6%9C%BA%E9%85%8D%E5%90%88%EF%BC%8C%E4%B8%80%E4%BC%A0%E4%B8%80%E6%89%A3%E5%91%BD%E4%B8%AD%E9%9D%B6%E5%9C%88.mp4)
+>
+> <a href="videos/10-%E5%8F%8C%E6%9C%BA%E9%85%8D%E5%90%88%EF%BC%8C%E4%B8%80%E4%BC%A0%E4%B8%80%E6%89%A3%E5%91%BD%E4%B8%AD%E9%9D%B6%E5%9C%88.mp4"><img src="covers/10-%E5%8F%8C%E6%9C%BA%E9%85%8D%E5%90%88%EF%BC%8C%E4%B8%80%E4%BC%A0%E4%B8%80%E6%89%A3%E5%91%BD%E4%B8%AD%E9%9D%B6%E5%9C%88.jpg" width="310" alt="双机配合，一传一扣命中靶圈"></a>
+
+好好的排球，打着打着开始投篮了。
+
+## 所以，我们到底 Solve 了什么？
+
+这次整活最让我们兴奋的，是发现**从 0 到 1** 竟然可以这么快。
+
+有了一个脑洞，我们用几句话讲给 Astra 听，让它写出第一版程序，再把程序丢进仿真器里跑一跑。很快，我们就能看到自己的想法究竟会怎么飞，甚至会怎么摔。
+
+而**从 1 到 100**，还有太多值得琢磨的地方。
+
+如果刚才那一扣晚了几十毫秒，球还能落进靶圈吗？
+
+同样是飞机往下掉，究竟是载重变了、电机推力衰减了，还是控制指令来晚了？
+
+我们可以通过域随机化（Domain Randomization）不断改变这些条件，但一段固定的规则并不会因此自动学会适应这些变化。
+
+要让无人机在复杂环境中也能稳定发挥，还得考虑感知误差和真实的飞行动力学。在强化学习（RL）、可微仿真和通过时间反向传播（BPTT）这些方向上，还有很多问题值得我们探索。
+
+至于开头那句“We have completely solved UAV.”，**嗯，先撤回。视频留下。**
+
+[进入微分智飞的飞行实验室，看看更多脑洞](https://flight-atlas-zipeng.superboysb.chatgpt.site/)　[GitHub / Solve UAV](https://github.com/superboySB/solve-uav)
+
+## 最后，送大家两条航迹
+
+> **插入视频**　[11-顶风画一颗五角星.mp4](videos/11-%E9%A1%B6%E9%A3%8E%E7%94%BB%E4%B8%80%E9%A2%97%E4%BA%94%E8%A7%92%E6%98%9F.mp4)
+>
+> <a href="videos/11-%E9%A1%B6%E9%A3%8E%E7%94%BB%E4%B8%80%E9%A2%97%E4%BA%94%E8%A7%92%E6%98%9F.mp4"><img src="covers/11-%E9%A1%B6%E9%A3%8E%E7%94%BB%E4%B8%80%E9%A2%97%E4%BA%94%E8%A7%92%E6%98%9F.jpg" width="310" alt="顶风画一颗五角星"></a>
+
+**这颗星，献给无人机领域的前辈们。**
+
+感谢你们一直以来的探索，带来了那么多令人叹为观止的真实飞行。每每看到那些精彩瞬间，我们总忍不住把进度条往回拉，问上一句“等等，这一段到底是怎么飞出来的？”
+
+> **插入视频**　[12-高速画八字.mp4](videos/12-%E9%AB%98%E9%80%9F%E7%94%BB%E5%85%AB%E5%AD%97.mp4)
+>
+> <a href="videos/12-%E9%AB%98%E9%80%9F%E7%94%BB%E5%85%AB%E5%AD%97.mp4"><img src="covers/12-%E9%AB%98%E9%80%9F%E7%94%BB%E5%85%AB%E5%AD%97.jpg" width="310" alt="高速画八字"></a>
+
+至于那个躺平的 8，就送给屏幕前的各位。愿新的一年，脑洞大一点，炸机少一点，好奇心永远在线。
+
+**微分智飞祝大家 2027 新年快乐！　快乐多到 ∞。**
